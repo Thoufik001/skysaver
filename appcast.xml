@@ -3,13 +3,22 @@
     <channel>
         <title>SkySaver</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Fri, 27 Nov 2026 21:05:25 +0530</pubDate>
+            <sparkle:version>202611272105</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<html><body style="font-family:-apple-system,sans-serif"><h3>SkySaver 0.3.1</h3><ul><li>Lighter on your Mac: uses less processing power at night and as the sun moves</li><li>Same sky, same moon, smoother on older Macs</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/Thoufik001/skysaver/releases/download/builds/SkySaver-0.3.1.zip" length="21331036" type="application/octet-stream" sparkle:edSignature="DMkkWplqc9NUmQ/1OQK79KCcULcGzLPR2OqcJoYagXRk92Tbn1De1gKa1gV+7rCz1AJISC3YZK+lxSv1V7r4Aw=="/>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Wed, 18 Nov 2026 22:49:08 +0530</pubDate>
             <sparkle:version>202611182249</sparkle:version>
             <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<html><body style="font-family:-apple-system,sans-serif"><h3>SkySaver 0.3.0</h3><ul><li>A real moon: true phase, gentle glow and pond reflection, bigger supermoons</li><li>Animation & interaction now freezes the rain and birds, while the sky colour follows the time</li><li>Settings opens inside the menu-bar card, and React to my cursor moved into it</li><li>Bird sound plays only at dawn and dusk, and the fireworks are removed</li><li>Smoother return from full-screen apps</li></ul></body></html>]]></description>
             <enclosure url="https://github.com/Thoufik001/skysaver/releases/download/builds/SkySaver-0.3.0.zip" length="21331020" type="application/octet-stream" sparkle:edSignature="VRFWZ0at0SP2Jv+zrPlAB9QLvW2gczLXORLX68fb2LkHWStJY5UUH5DeqScc//XUTe3rUmDSutH+deBpq8ZQBw=="/>
         </item>
         <item>
@@ -20,15 +29,6 @@
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/Thoufik001/skysaver/releases/download/builds/SkySaver-0.2.3.zip" length="21693821" type="application/octet-stream" sparkle:edSignature="JRPySAgNL0bRfZb/eICxP+bYMbIDAqiieaNVh3bAWgWRJXV1X6D6GKcrjvHgJ1FNyq+w+SJyMGeJ24FBsyvcDw=="/>
-        </item>
-        <item>
-            <title>0.2.2</title>
-            <pubDate>Fri, 13 Nov 2026 23:09:07 +0530</pubDate>
-            <sparkle:version>202611132309</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Thoufik001/skysaver/releases/download/builds/SkySaver-0.2.2.zip" length="21686058" type="application/octet-stream" sparkle:edSignature="UqeOolbzWUYCnJ65vpnEf0ZcVTlntE7t7BHqr71WO9BGp4hF8TqxEbYRygE8jZF7mLbGKN+CMxMIhywHmdr0Bw=="/>
         </item>
     </channel>
 </rss>
